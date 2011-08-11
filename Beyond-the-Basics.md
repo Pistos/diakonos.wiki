@@ -1,0 +1,17 @@
+This page lists and describes a few of the more advanced things you can do with Diakonos.
+
+### Select code blocks
+
+Use `Alt-space` to select the block of code containing the current line (for non-empty lines).  Press `Alt-space` more times to select increasingly outer code blocks.
+
+### Search within selection
+
+After selecting text, all find functions (including replace functions) restrict themselves to searching only within the selected area.
+
+### Select words
+
+Press `Ctrl-space` twice to select the current word.  Press `Ctrl-space` more times to expand the selection to include more words.
+
+### Delete to, from or within
+
+Press `Ctrl-D Ctrl-T` and then type a character to delete from the cursor up to the next instance of that character.  Press `Ctrl-D Ctrl-F` and then type a character to delete from the previous instance of that character up to the cursor.  Press `Ctrl-D Ctrl-I` and then type a character to delete between the nearest instances of that character.  If a bracket character is typed, Diakonos will delete between matching opposite brackets (e.g. between `[` and `]`).
