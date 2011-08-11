@@ -20,6 +20,6 @@ Some other basic functions:
     Configure Diakonos      F12
     Begin selecting text    Ctrl-space
     Stop selecting text     Alt-U
-    Save buffer as          Alt-S
+    Save buffer as          Alt-Shift-S
     Clear match highlights  Ctrl-Alt-U
     Smart indent            Tab
