@@ -1,3 +1,3 @@
-[[The Easiest Way to Install Diakonos]]
-[[The Basics]]
-[[Beyond the Basics]]
+* [[The Easiest Way to Install Diakonos]]
+* [[The Basics]]
+* [[Beyond the Basics]]
