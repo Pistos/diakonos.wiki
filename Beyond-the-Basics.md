@@ -63,3 +63,11 @@ Use `Alt-A` to align source code into columns.  Useful for prettifying multi-lin
 ### Word completion
 
 Type the beginning of a word, then press `Alt-E` to complete it using the words found in the current buffer.
+
+### Run anything
+
+`F2` to run a shell command and get the results in a new buffer.  `F8` to run a shell command and see the exit status (discard output).  `Shift-F2` to run arbitrary Ruby code.
+
+### Macros
+
+`Alt-M` to start or stop macro recording.  `F4` to play back the last recorded macro.
