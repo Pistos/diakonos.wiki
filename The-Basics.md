@@ -23,3 +23,5 @@ Some other basic functions:
     Save buffer as          Alt-Shift-S
     Clear match highlights  Ctrl-Alt-U
     Smart indent            Tab
+    Switch to buffers       Alt-1, Alt-2, etc. Alt-0 0 for 10
+    List buffers            Ctrl-Alt-B
