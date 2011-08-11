@@ -74,4 +74,8 @@ Type the beginning of a word, then press `Alt-E` to complete it using the words 
 
 ### Comment out, uncomment
 
-`Alt-Shift-3` (i.e. `Alt-#`) to comment out the current line or current selection.  `Alt-Shift-2` (`Alt-@`) to uncomment.
+`Alt-Shift-3` (i.e. `Alt-#`) to comment out the current line or selection.  `Alt-Shift-2` (`Alt-@`) to uncomment.
+
+### Manual indentation
+
+Use `Alt-I` and `Alt-Shift-I` to manually indent and unindent the current line or selection.
