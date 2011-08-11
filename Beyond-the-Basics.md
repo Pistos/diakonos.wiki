@@ -31,3 +31,7 @@ Groups in search expressions (captured with parentheses) can be referred to in r
 ### Process text with Ruby
 
 Select some lines.  Press `F7`, then enter any Ruby code that operates on a `line` variable.  The Ruby code is executed on every line.  Or: select some lines and press `Alt-F7`.  The given Ruby code is executed on an Array containing the selected lines, represented by a `lines` variable.
+
+### Context line
+
+Press `Alt-Shift-C` to toggle the context line on and off.  The context line shows the outermost blocks surrounding the current line.  This feature mostly obviates the need for code folding.
