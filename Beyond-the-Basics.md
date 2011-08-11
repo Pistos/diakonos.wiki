@@ -35,3 +35,7 @@ Select some lines.  Press `F7`, then enter any Ruby code that operates on a `lin
 ### Context line
 
 Press `Alt-Shift-C` to toggle the context line on and off.  The context line shows the outermost blocks surrounding the current line.  This feature mostly obviates the need for code folding.
+
+### Back button
+
+Press `Ctrl-J` to jump back to a previous location.  `Ctrl-L` to jump forward.
