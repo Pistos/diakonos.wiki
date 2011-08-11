@@ -15,3 +15,7 @@ Press `Ctrl-space` twice to select the current word.  Press `Ctrl-space` more ti
 ### Delete to, from or within
 
 Press `Ctrl-D Ctrl-T` and then type a character to delete from the cursor up to the next instance of that character.  Press `Ctrl-D Ctrl-F` and then type a character to delete from the previous instance of that character up to the cursor.  Press `Ctrl-D Ctrl-I` and then type a character to delete between the nearest instances of that character.  If a bracket character is typed, Diakonos will delete between matching opposite brackets (e.g. between `[` and `]`).
+
+### Grep
+
+`Alt-G` to grep the current buffer.  `Alt-Shift-G` to grep all buffers at once.  `Ctrl-Alt-G` to grep within a directory.  When typing in the expression to grep for, matches are shown while you type.  Use F6 and F5 to increase or decrease the amount of context shown around each match.  Use the arrow keys to select a match and press Enter to jump to the selected match.  
