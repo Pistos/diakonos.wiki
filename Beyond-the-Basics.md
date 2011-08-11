@@ -71,3 +71,7 @@ Type the beginning of a word, then press `Alt-E` to complete it using the words 
 ### Macros
 
 `Alt-M` to start or stop macro recording.  `F4` to play back the last recorded macro.
+
+### Comment out, uncomment
+
+`Alt-Shift-3` (i.e. `Alt-#`) to comment out the current line or current selection.  `Alt-Shift-2` (`Alt-@`) to uncomment.
