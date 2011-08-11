@@ -79,3 +79,11 @@ Type the beginning of a word, then press `Alt-E` to complete it using the words 
 ### Manual indentation
 
 Use `Alt-I` and `Alt-Shift-I` to manually indent and unindent the current line or selection.
+
+### Fuzzy file find
+
+By default fuzzy file finding is on.  When you specify a file to open with `Ctrl-O`, you only have to type a few of the distinguishing characters of the file or path, and then select the file from the list of matches.  For example, to open a filepath `lib/application/module/filename.rb`, you could just type `mo/fil`.  Set the session directory (`Alt-S D`) to tell Diakonos where to do the fuzzy file finding from.  Use the `fuzzy_file_find.ignore` configuration directive to filter out directories from the fuzzy file find.
+
+### Search while searching
+
+While typing in a search expression with a find function, Diakonos will jump to and highlight matches as you type.  `F3` and `Shift-F3` also work while typing (before you press Enter to submit the search).
