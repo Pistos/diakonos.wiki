@@ -39,3 +39,7 @@ Press `Alt-Shift-C` to toggle the context line on and off.  The context line sho
 ### Back button
 
 Press `Ctrl-J` to jump back to a previous location.  `Ctrl-L` to jump forward.
+
+### Open at a specific line
+
+When opening files (whether when starting Diakonos, or with `Ctrl-O`), provide a line number by suffixing the filename with a colon and a number.  e.g. `some/file.rb:56`  Diakonos can parse the stack trace output of some languages (such as Ruby and Python), so it is unnecessary to clean up stack trace lines: Simply double click a file with line number from a stack trace, then paste it to Diakonos.  e.g. Diakonos understands `lib/diakonos.rb:307:in`.
