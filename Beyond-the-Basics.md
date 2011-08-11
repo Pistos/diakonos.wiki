@@ -19,3 +19,15 @@ Press `Ctrl-D Ctrl-T` and then type a character to delete from the cursor up to 
 ### Grep
 
 `Alt-G` to grep the current buffer.  `Alt-Shift-G` to grep all buffers at once.  `Ctrl-Alt-G` to grep within a directory.  When typing in the expression to grep for, matches are shown while you type.  Use F6 and F5 to increase or decrease the amount of context shown around each match.  Use the arrow keys to select a match and press Enter to jump to the selected match.  
+
+### Diff
+
+To diff two sets of lines, copy the first set to the clipboard, then select the second set and press `Alt-D`.  (`Ctrl-W` to close the diff buffer.)
+
+### Regexp groups in replacement
+
+Groups in search expressions (captured with parentheses) can be referred to in replacements using \1, \2, etc.
+
+### Process text with Ruby
+
+Select some lines.  Press `F7`, then enter any Ruby code that operates on a `line` variable.  The Ruby code is executed on every line.  Or: select some lines and press `Alt-F7`.  The given Ruby code is executed on an Array containing the selected lines, represented by a `lines` variable.
