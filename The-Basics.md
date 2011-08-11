@@ -14,6 +14,8 @@ Diakonos uses all the common GUI shortcuts, so you already know many of them rig
     Undo                    Ctrl-Z
     Redo                    Ctrl-Y
     Help                    F1
+    Next word               Ctrl-right or Alt-right
+    Previous word           Ctrl-left or Alt-left
 
 Some other basic functions:
 
