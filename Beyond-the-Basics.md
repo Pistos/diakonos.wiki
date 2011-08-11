@@ -12,6 +12,10 @@ After selecting text, all find functions (including replace functions) restrict 
 
 Press `Ctrl-space` twice to select the current word.  Press `Ctrl-space` more times to expand the selection to include more words.
 
+### Block selection
+
+`Alt-Shift-M B` to switch to block (rectangular) selection.  `Alt-Shift-M N` to return to normal selection.
+
 ### Delete to, from or within
 
 Press `Ctrl-D Ctrl-T` and then type a character to delete from the cursor up to the next instance of that character.  Press `Ctrl-D Ctrl-F` and then type a character to delete from the previous instance of that character up to the cursor.  Press `Ctrl-D Ctrl-I` and then type a character to delete between the nearest instances of that character.  If a bracket character is typed, Diakonos will delete between matching opposite brackets (e.g. between `[` and `]`).
@@ -47,3 +51,15 @@ When opening files (whether when starting Diakonos, or with `Ctrl-O`), provide a
 ### Columnize
 
 Use `Alt-A` to align source code into columns.  Useful for prettifying multi-line hashes, arrays, assignment, etc.
+
+### Renumber buffers
+
+`Ctrl-B 1` to renumber the current buffer to buffer 1.  Same idea for 2, 3, etc.
+
+### Close tags
+
+`Alt-C` to close XML and HTML tags.  This can be configured for any language.
+
+### Word completion
+
+Type the beginning of a word, then press `Alt-E` to complete it using the words found in the current buffer.
