@@ -6,6 +6,10 @@ This page lists and describes a few of the more advanced things you can do with 
 
 By default fuzzy file finding is on.  When you specify a file to open with `Ctrl-O`, you only have to type a few of the distinguishing characters of the file or path, and then select the file from the list of matches.  For example, to open a filepath `lib/application/module/filename.rb`, you could just type `mo/fil`.  Set the session directory (`Alt-S D`) to tell Diakonos where to do the fuzzy file finding from.  Use the `fuzzy_file_find.ignore` configuration directive to filter out directories from the fuzzy file find.
 
+### Tab completion
+
+If fuzzy file finding is not your thing, you can use tab completion to traverse down paths.  The up and down arrow keys are also available for selecting a file from the presented list of directory contents.  Press Enter to open the highlighted file.  Press `Ctrl-W` to delete the right-most path component on the input line (i.e. travel up the path).  `Ctrl-K` deletes the whole line so you can start over.
+
 ### Open at a specific line
 
 When opening files (whether when starting Diakonos, or with `Ctrl-O`), provide a line number by suffixing the filename with a colon and a number.  e.g. `some/file.rb:56`  Diakonos can parse the stack trace output of some languages (such as Ruby and Python), so it is unnecessary to clean up stack trace lines: Simply double click a file with line number from a stack trace, then paste it to Diakonos.  e.g. Diakonos understands `lib/diakonos.rb:307:in`.
