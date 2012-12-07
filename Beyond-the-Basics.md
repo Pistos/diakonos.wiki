@@ -80,7 +80,7 @@ Press `Ctrl-J` to jump back to a previous location.  `Ctrl-L` to jump forward.
 
 ### Columnize
 
-Use `Alt-A` to align source code into columns.  Useful for prettifying multi-line hashes, arrays, assignment, etc.
+Select some lines, then press `Alt-A` to align source code into columns.  Useful for prettifying multi-line hashes, arrays, assignment, etc.
 
 ### Renumber buffers
 
