@@ -7,3 +7,4 @@ Some Diakonos extensions:
 * [dk-macro-extension](https://github.com/iduru/dk-macro-extension)
 * [dk-pivotal-tracker](https://github.com/Pistos/dk-pivotal-tracker)
 * [dk-rally](https://github.com/Pistos/dk-rally)
+* [dk-tmux](https://github.com/Pistos/dk-tmux)
