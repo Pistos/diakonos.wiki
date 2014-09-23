@@ -27,3 +27,5 @@ Some other basic functions:
     Smart indent            Tab
     Switch to buffers       Alt-1, Alt-2, etc. Alt-0 0 for 10
     List buffers            Ctrl-Alt-B
+
+Also supported is selecting text by holding down shift and moving the cursor.
