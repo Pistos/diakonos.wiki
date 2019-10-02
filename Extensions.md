@@ -8,3 +8,4 @@ Some Diakonos extensions:
 * [dk-pivotal-tracker](https://github.com/Pistos/dk-pivotal-tracker)
 * [dk-rally](https://github.com/Pistos/dk-rally)
 * [dk-tmux](https://github.com/Pistos/dk-tmux)
+* [dk-eslint](http://github.com/Pistos/dk-eslint)
